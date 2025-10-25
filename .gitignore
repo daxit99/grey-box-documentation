@@ -1,0 +1,73 @@
+# Grey-box Documentation - Git Ignore File
+
+# macOS Files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Thumbnails
+Thumbs.db
+
+# Files that might appear in the root of a volume
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+# Directories potentially created on remote AFP share
+.AppleDB
+.AppleDesktop
+Network Trash Folder
+Temporary Items
+.apdisk
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# Sensitive Information (Never commit these!)
+# Note: We don't have code with secrets here, but listing for safety
+**/secrets/
+**/credentials/
+*.env
+*.env.local
+*.env.*.local
+config.local.*
+*_TOKEN
+*_SECRET
+*_KEY
+
+# Temporary Files
+*.tmp
+*.temp
+*.log
+*.cache
+
+# OS generated files
+Icon?
+
+# Backup files
+*.bak
+*.backup
+*~
+
+# Local configuration files that shouldn't be shared
+local_config.*
+
+# Test data with potentially sensitive info
+test_data_real.csv
+test_data_production.*
+
